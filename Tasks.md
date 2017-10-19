@@ -106,7 +106,7 @@ Shapes = [
 [{{X1,Y1},{X2,Y2}} || {{X1,Y1},{X2,Y2}} <- Shapes, abs((X2-X1)*(Y2-Y1)) < 101]. 
 
 Написать binary comprehension, который сериализует список прямоугольников в бинарное представление.
-ShapesBin = term_to_binary(Shapes).  
+**ShapesBin = term_to_binary(Shapes).**  
 Напишите list comprehension, распакует бинарную строку в список, эквивалентный списку Shapes.
-S = binary_to_term(ShapesBin).
+**S = binary_to_term(ShapesBin).**
 
